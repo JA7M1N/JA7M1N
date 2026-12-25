@@ -1,4 +1,4 @@
-# Refreshes assets/stats.svg (contributions, repos, stars, languages) once a day.
+# Refreshes assets/stats-<ASSET_VERSION>.svg (contributions, repos, stars, languages) once a day.
 name: Spider-Sense
 
 on:
